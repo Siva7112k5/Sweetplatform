@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SweetDelight - Multi-Vendor Sweet Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">Sweet<span>Delight</span></div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cart.html">Cart <span class="cart-count">0</span></a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="tracking.html">Track Order</a></li>
+                    <li><a href="login.html" class="login-btn" id="loginNavBtn">Login</a></li>
+                    <li><a href="#" class="logout-btn" id="logoutBtn" style="display: none;">Logout</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Welcome to SweetDelight</h1>
+                <p>Experience the finest handcrafted sweets, cookies, and cakes made with love and tradition.</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn btn-primary">Order Now</a>
+                    <a href="#special-offers" class="btn btn-secondary">Special Offers</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="special-offers" class="offers">
+        <div class="container">
+            <h2 class="section-title">Sweet Deals</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <h3>Sweet Thursday</h3>
+                    <p>Traditional Indian Sweets</p>
+                    <div class="discount">20% OFF</div>
+                    <a href="menu.html?category=sweets" class="btn btn-small">Order Now</a>
+                </div>
+                <div class="offer-card">
+                    <h3>Cookie Carnival</h3>
+                    <p>Assorted Cookies</p>
+                    <div class="discount">15% OFF</div>
+                    <a href="menu.html?category=cookies" class="btn btn-small">Order Now</a>
+                </div>
+                <div class="offer-card">
+                    <h3>Cake Festival</h3>
+                    <p>Premium Cakes</p>
+                    <div class="discount">25% OFF</div>
+                    <a href="menu.html?category=cakes" class="btn btn-small">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card" onclick="window.location.href='menu.html?category=sweets'">
+                    <div class="category-icon">🍬</div>
+                    <h3>Sweets</h3>
+                    <p>Traditional & Modern</p>
+                </div>
+                <div class="category-card" onclick="window.location.href='menu.html?category=cookies'">
+                    <div class="category-icon">🍪</div>
+                    <h3>Cookies</h3>
+                    <p>Crunchy & Delicious</p>
+                </div>
+                <div class="category-card" onclick="window.location.href='menu.html?category=cakes'">
+                    <div class="category-icon">🎂</div>
+                    <h3>Cakes</h3>
+                    <p>Eggless & Regular</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SweetDelight</h3>
+                    <p>Your one-stop destination for traditional and modern sweets from multiple vendors.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="orders.html">My Orders</a></li>
+                        <li><a href="tracking.html">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@sweetdelight.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SweetDelight. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

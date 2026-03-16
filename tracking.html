@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Order - SweetDelight</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">Sweet<span>Delight</span></div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cart.html">Cart <span class="cart-count">0</span></a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="tracking.html" class="active">Track Order</a></li>
+                    <li><a href="login.html" class="login-btn" id="loginNavBtn">Login</a></li>
+                    <li><a href="#" class="logout-btn" id="logoutBtn" style="display: none;">Logout</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="tracking-section">
+        <div class="container">
+            <h1 class="page-title">Track Your Order</h1>
+            
+            <div class="tracking-container">
+                <!-- LEFT COLUMN - TRACKING FORM -->
+                <div class="tracking-form-container">
+                    <div class="tracking-form">
+                        <h3>
+                            <i class="fas fa-search"></i> 
+                            Enter Order Details
+                        </h3>
+                        
+                        <form id="track-form">
+                            <div class="form-group">
+                                <label for="username">
+                                    <i class="fas fa-user"></i> 
+                                    Your Name
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="username" 
+                                    placeholder="Enter your full name" 
+                                    value="Nizanth's"
+                                    required
+                                >
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">
+                                    <i class="fas fa-phone"></i> 
+                                    Phone Number
+                                </label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    placeholder="Enter 10-digit mobile number" 
+                                    pattern="[0-9]{10}"
+                                    value="9876543210"
+                                    required
+                                >
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="order-id">
+                                    <i class="fas fa-hashtag"></i> 
+                                    Order ID
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="order-id" 
+                                    placeholder="Enter your order ID (e.g., SWT2026025)" 
+                                    value="SWT2026025"
+                                    required
+                                >
+                            </div>
+                            
+                            <button type="submit" class="track-btn">
+                                <i class="fas fa-truck"></i> 
+                                Track My Order
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- ORDER STATUS (Hidden by default) -->
+                    <div class="order-status" style="display: none;">
+                        <h3>
+                            <i class="fas fa-clock"></i> 
+                            Order Status
+                        </h3>
+                        
+                        <div class="status-steps">
+                            <div class="step completed">
+                                <div class="step-icon">✓</div>
+                                <span>Confirmed</span>
+                            </div>
+                            <div class="step active">
+                                <div class="step-icon">2</div>
+                                <span>Preparing</span>
+                            </div>
+                            <div class="step">
+                                <div class="step-icon">3</div>
+                                <span>Out for Delivery</span>
+                            </div>
+                            <div class="step">
+                                <div class="step-icon">4</div>
+                                <span>Delivered</span>
+                            </div>
+                        </div>
+                        
+                        <div class="delivery-info" id="deliveryInfo">
+                            <p>
+                                <i class="fas fa-clock"></i> 
+                                <span>Estimated Delivery: <strong>30-45 minutes</strong></span>
+                            </p>
+                            <p>
+                                <i class="fas fa-map-marker-alt"></i> 
+                                <span>Delivering to: <strong id="deliveryAddress">123 Sweet Street, Mumbai</strong></span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- RIGHT COLUMN - MAP -->
+                <div class="map-container">
+                    <h3>
+                        <i class="fas fa-map-marked-alt"></i> 
+                        Live Location Tracking
+                    </h3>
+                    
+                    <div id="map" class="map"></div>
+                    
+                    <!-- DELIVERY PARTNER (Hidden by default) -->
+                    <div class="delivery-partner" id="deliveryPartner" style="display: none;">
+                        <img 
+                            src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=100&h=100&fit=crop" 
+                            alt="Delivery Partner"
+                        >
+                        <div class="partner-info">
+                            <h4 id="partnerName">Rahul Sharma</h4>
+                            <p>
+                                <i class="fas fa-bicycle"></i> 
+                                Your Delivery Partner
+                            </p>
+                            <p>
+                                <i class="fas fa-phone"></i> 
+                                <span id="partnerPhone">+91 98765 43210</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SweetDelight</h3>
+                    <p>Your one-stop destination for traditional and modern sweets from multiple vendors.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="orders.html">My Orders</a></li>
+                        <li><a href="tracking.html">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@sweetdelight.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SweetDelight. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

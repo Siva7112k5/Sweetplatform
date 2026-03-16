@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation - SweetDelight</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">Sweet<span>Delight</span></div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cart.html">Cart <span class="cart-count">0</span></a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="tracking.html">Track Order</a></li>
+                    <li><a href="login.html" class="login-btn" id="loginNavBtn">Login</a></li>
+                    <li><a href="#" class="logout-btn" id="logoutBtn" style="display: none;">Logout</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="confirmation-section">
+        <div class="container">
+            <div class="confirmation-box">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                
+                <h1>Order Confirmed!</h1>
+                <p class="confirmation-message">Thank you for your order. Your sweet treats will be delivered soon!</p>
+                
+                <div class="order-details-card" id="orderDetailsCard">
+                    <h3>Order Details</h3>
+                    <div class="detail-row">
+                        <span>Order Number:</span>
+                        <strong id="orderNumber">SWT2026025</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Name:</span>
+                        <strong id="confirmName">-</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Phone:</span>
+                        <strong id="confirmPhone">-</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Address:</span>
+                        <strong id="confirmAddress">-</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Payment Method:</span>
+                        <strong id="confirmPayment">-</strong>
+                    </div>
+                    <div class="detail-row total-row">
+                        <span>Total Amount:</span>
+                        <strong id="confirmTotal">₹0</strong>
+                    </div>
+                </div>
+                
+                <div class="ordered-items">
+                    <h3>Items Ordered</h3>
+                    <div class="items-list" id="itemsList"></div>
+                </div>
+                
+                <div class="confirmation-actions">
+                    <a href="tracking.html" class="btn btn-primary">Track Order</a>
+                    <a href="menu.html" class="btn btn-secondary">Order More</a>
+                    <a href="orders.html" class="btn btn-secondary">View All Orders</a>
+                </div>
+                
+                <p class="delivery-note">
+                    <i class="fas fa-clock"></i> Estimated delivery: 30-45 minutes
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SweetDelight</h3>
+                    <p>Your one-stop destination for traditional and modern sweets from multiple vendors.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="orders.html">My Orders</a></li>
+                        <li><a href="tracking.html">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@sweetdelight.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SweetDelight. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
